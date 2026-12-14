@@ -1,8 +1,6 @@
 <div align="center">
 
-# Nexia Gestão
-
-### O sistema de gestão feito para quem faz o social acontecer
+<img src="banner.svg" alt="Nexia Gestão: o sistema de gestão para quem faz o social acontecer" width="100%">
 
 Atendimento, doações, cestas básicas, estoque, financeiro e prestação de contas no mesmo lugar.<br>
 Para OSCs, ONGs, creches, associações e projetos sociais. Direto no navegador ou no celular.
@@ -28,6 +26,7 @@ Para OSCs, ONGs, creches, associações e projetos sociais. Direto no navegador 
 - [Tudo o que o sistema faz](#tudo-o-que-o-sistema-faz)
 - [Configurações: a instituição monta o sistema do seu jeito](#configurações-a-instituição-monta-o-sistema-do-seu-jeito)
 - [Planos](#planos)
+- [🎯 Qual plano é o meu?](#-qual-plano-é-o-meu)
 - [Como começar](#como-começar)
 - [Segurança e LGPD](#segurança-e-lgpd)
 - [Perguntas frequentes](#perguntas-frequentes)
@@ -50,14 +49,7 @@ Muita instituição social ainda trabalha com caderno, planilha solta e grupo de
 
 Tudo o que a instituição faz fica registrado uma vez só e vira relatório sozinho.
 
-```mermaid
-flowchart LR
-    A[Doação chega<br>em dinheiro, Pix ou material] --> B[Entra no estoque<br>com recibo para o doador]
-    B --> C[Monta a cesta<br>com a validade de cada produto]
-    C --> D[Entrega à família<br>aviso por WhatsApp]
-    D --> E[Ficha do atendido<br>histórico completo]
-    E --> F[Relatório e painel do ano<br>prontos para o edital]
-```
+<img src="fluxo.svg" alt="A doação chega, entra no estoque, vira cesta, é entregue à família e vira relatório" width="100%">
 
 - **Simples:** em português, com poucos cliques, pensado para equipes pequenas, voluntários e estagiários.
 - **Em qualquer lugar:** funciona no computador e no celular e pode ser instalado na tela inicial como aplicativo.
@@ -128,6 +120,20 @@ Cada instituição é diferente. Por isso a coordenação ajusta o sistema sozin
 | **Pix** | Ativar a página de doação com a chave Pix da instituição |
 | **Cestas** | Escolher com quantos dias de antecedência o sistema avisa sobre a validade |
 
+**Exemplo:** cada cargo enxerga só o que precisa (dá para dar zoom e arrastar o diagrama):
+
+```mermaid
+flowchart LR
+    C([Coordenação]) -->|vê e edita tudo| T[Todos os módulos]
+    E([Estoquista]) -->|edita| ES[Estoque do setor Alimentos]
+    E -.->|só consulta| CE[Cestas básicas]
+    V([Voluntário de entregas]) -->|edita| EN[Entregas]
+    V -.->|só consulta| AT[Lista de atendidos]
+    A([Assistente social]) -->|edita| AT2[Atendidos, agenda e encaminhamentos]
+    A -.->|não vê| FI[Financeiro]
+    style FI stroke-dasharray: 5 5
+```
+
 As permissões valem também no banco de dados, não só na tela: quem não tem acesso a um módulo não consegue ver aqueles dados de jeito nenhum.
 
 ---
@@ -158,6 +164,59 @@ Todos os planos são **sem fidelidade** e incluem hospedagem, atualizações, ba
 | **Mensalidade** | **R$ 110** | **R$ 210** | **R$ 360** | **sob consulta** |
 
 <sub>* Integração cobrada à parte. Plano anual: pague 10 meses e use 12.</sub>
+
+---
+
+## 🎯 Qual plano é o meu?
+
+Responda clicando nas perguntas:
+
+<details>
+<summary><b>Quantas pessoas a instituição atende hoje?</b></summary>
+<br>
+
+<details>
+<summary>👉 Até 100 pessoas</summary>
+<br>
+
+<details>
+<summary>Precisa controlar cestas, doações, estoque ou financeiro?</summary>
+
+- **Não, só atendimento, agenda e relatórios** → 🌱 **Semente**, R$ 110/mês
+- **Sim** → 🌿 **Raiz**, R$ 210/mês
+
+</details>
+</details>
+
+<details>
+<summary>👉 De 100 a 400 pessoas</summary>
+<br>
+
+<details>
+<summary>Trabalha com projetos, metas e editais com prestação de contas detalhada?</summary>
+
+- **Não** → 🌿 **Raiz**, R$ 210/mês (o mais escolhido)
+- **Sim** → 🌳 **Floresta**, R$ 360/mês
+
+</details>
+</details>
+
+<details>
+<summary>👉 De 400 a 1.000 pessoas</summary>
+
+→ 🌳 **Floresta**, R$ 360/mês: até 1.000 atendidos, 25 pessoas na equipe, projetos e suporte prioritário.
+
+</details>
+
+<details>
+<summary>👉 Mais de 1.000 pessoas, várias unidades ou precisa integrar com outro sistema</summary>
+
+→ 🏛️ **Sob medida**: sem limite, módulos feitos para a instituição e integração com contabilidade, ERP ou site. [Peça um orçamento](https://wa.me/5551996443906?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20do%20plano%20Sob%20medida%20do%20Nexia%20Gest%C3%A3o.).
+
+</details>
+</details>
+
+Ficou em dúvida? [Chame no WhatsApp](https://wa.me/5551996443906?text=Ol%C3%A1!%20Quero%20ajuda%20para%20escolher%20o%20plano%20do%20Nexia%20Gest%C3%A3o.) e a gente indica o plano certo.
 
 ---
 

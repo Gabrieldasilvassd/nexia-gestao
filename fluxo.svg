@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 230" width="1200" height="230" role="img" aria-label="Fluxo: a doação chega, entra no estoque, vira cesta, é entregue à família e aparece no relatório">
+  <style>
+    text { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; fill: #5B6B80; text-anchor: middle; }
+    .rot { font-size: 19px; font-weight: 600; fill: #1E4A8A; }
+    .det { font-size: 14px; }
+    .num { font-size: 26px; font-weight: 700; fill: #fff; }
+    .linha { stroke: #C9D3E0; stroke-width: 4; stroke-dasharray: 10 8; animation: anda 1.2s linear infinite; fill: none; }
+    @keyframes anda { to { stroke-dashoffset: -18; } }
+    .no { fill: #1E4A8A; transform-box: fill-box; transform-origin: center; animation: pulsa 10s infinite; }
+    .n2 { animation-delay: 2s; } .n3 { animation-delay: 4s; } .n4 { animation-delay: 6s; } .n5 { animation-delay: 8s; }
+    @keyframes pulsa { 0%, 20%, 100% { fill: #1E4A8A; transform: scale(1); } 6% { fill: #2E9E7E; transform: scale(1.18); } }
+    .viaja { fill: #2E9E7E; }
+    @media (prefers-reduced-motion: reduce) { .linha, .no { animation: none; } .viaja { display: none; } }
+  </style>
+  <rect width="1200" height="230" rx="18" fill="#F5F8FC"/>
+  <path id="trilho" class="linha" d="M120 85 H1080"/>
+  <circle class="viaja" r="9"><animateMotion dur="10s" repeatCount="indefinite"><mpath href="#trilho"/></animateMotion></circle>
+  <g>
+    <circle class="no" cx="120" cy="85" r="38"/><text class="num" x="120" y="94">1</text>
+    <text class="rot" x="120" y="160">Doação chega</text><text class="det" x="120" y="184">dinheiro, Pix ou material</text>
+  </g>
+  <g>
+    <circle class="no n2" cx="360" cy="85" r="38"/><text class="num" x="360" y="94">2</text>
+    <text class="rot" x="360" y="160">Entra no estoque</text><text class="det" x="360" y="184">com recibo para o doador</text>
+  </g>
+  <g>
+    <circle class="no n3" cx="600" cy="85" r="38"/><text class="num" x="600" y="94">3</text>
+    <text class="rot" x="600" y="160">Vira cesta</text><text class="det" x="600" y="184">com a validade de cada produto</text>
+  </g>
+  <g>
+    <circle class="no n4" cx="840" cy="85" r="38"/><text class="num" x="840" y="94">4</text>
+    <text class="rot" x="840" y="160">Entregue à família</text><text class="det" x="840" y="184">e registrada na ficha</text>
+  </g>
+  <g>
+    <circle class="no n5" cx="1080" cy="85" r="38"/><text class="num" x="1080" y="94">5</text>
+    <text class="rot" x="1080" y="160">Vira relatório</text><text class="det" x="1080" y="184">pronto para o edital</text>
+  </g>
+</svg>

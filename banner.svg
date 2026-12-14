@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Nexia Gestão: sistema de gestão para OSCs, ONGs e projetos sociais">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F2747"/>
+      <stop offset=".55" stop-color="#1E4A8A"/>
+      <stop offset="1" stop-color="#2E7D6B"/>
+    </linearGradient>
+    <clipPath id="caixa"><rect width="1200" height="300" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif; fill: #fff; }
+    .titulo { font-size: 64px; font-weight: 700; letter-spacing: -1px; }
+    .sub { font-size: 24px; opacity: .85; }
+    .giro { font-size: 30px; font-weight: 600; fill: #8FE3C8; opacity: 0; animation: giro 18s infinite; }
+    .g2 { animation-delay: 3s; } .g3 { animation-delay: 6s; } .g4 { animation-delay: 9s; } .g5 { animation-delay: 12s; } .g6 { animation-delay: 15s; }
+    @keyframes giro { 0% { opacity: 0; transform: translateY(14px); } 3%, 14% { opacity: 1; transform: translateY(0); } 17%, 100% { opacity: 0; transform: translateY(-14px); } }
+    .bola { fill: #fff; opacity: .07; animation: flutua 9s ease-in-out infinite alternate; }
+    .b2 { animation-duration: 12s; } .b3 { animation-duration: 7s; }
+    @keyframes flutua { to { transform: translate(-40px, 30px); } }
+    .ponto { fill: #8FE3C8; animation: pisca 2s infinite; }
+    @keyframes pisca { 50% { opacity: .2; } }
+    @media (prefers-reduced-motion: reduce) { .giro, .bola, .ponto { animation: none; } .g1 { opacity: 1; } }
+  </style>
+  <g clip-path="url(#caixa)">
+    <rect width="1200" height="300" fill="url(#fundo)"/>
+    <circle class="bola" cx="1050" cy="40" r="160"/>
+    <circle class="bola b2" cx="900" cy="300" r="110"/>
+    <circle class="bola b3" cx="80" cy="280" r="90"/>
+    <text class="titulo" x="70" y="118">Nexia Gestão</text>
+    <text class="sub" x="72" y="162">O sistema de gestão para quem faz o social acontecer</text>
+    <circle class="ponto" cx="82" cy="219" r="7"/>
+    <text class="giro g1" x="102" y="230">Atendimento e famílias</text>
+    <text class="giro g2" x="102" y="230">Cestas básicas com validade</text>
+    <text class="giro g3" x="102" y="230">Doações por Pix com recibo</text>
+    <text class="giro g4" x="102" y="230">Estoque por setor e categoria</text>
+    <text class="giro g5" x="102" y="230">Financeiro e livro caixa</text>
+    <text class="giro g6" x="102" y="230">Prestação de contas pronta</text>
+  </g>
+</svg>
