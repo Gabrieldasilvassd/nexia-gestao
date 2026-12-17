@@ -6,7 +6,7 @@ Atendimento, doações, cestas básicas, estoque, financeiro e prestação de co
 Para OSCs, ONGs, creches, associações e projetos sociais. Direto no navegador ou no celular.
 
 [![Site](https://img.shields.io/badge/site-nexiatechrs.com.br-1E4A8A?style=for-the-badge)](https://nexiatechrs.com.br)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-(51)%2099644--3906-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5551996443906?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Nexia%20Gest%C3%A3o.)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-(51)%2092634--3119-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5551926343119?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Nexia%20Gest%C3%A3o.)
 
 ![Feito no RS](https://img.shields.io/badge/feito%20no-Rio%20Grande%20do%20Sul-2E7D32)
 ![LGPD](https://img.shields.io/badge/LGPD-pronto-1E4A8A)
@@ -212,12 +212,12 @@ Responda clicando nas perguntas:
 <details>
 <summary>👉 Mais de 1.000 pessoas, várias unidades ou precisa integrar com outro sistema</summary>
 
-→ 🏛️ **Sob medida**: sem limite, módulos feitos para a instituição e integração com contabilidade, ERP ou site. [Peça um orçamento](https://wa.me/5551996443906?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20do%20plano%20Sob%20medida%20do%20Nexia%20Gest%C3%A3o.).
+→ 🏛️ **Sob medida**: sem limite, módulos feitos para a instituição e integração com contabilidade, ERP ou site. [Peça um orçamento](https://wa.me/5551926343119?text=Ol%C3%A1!%20Quero%20um%20or%C3%A7amento%20do%20plano%20Sob%20medida%20do%20Nexia%20Gest%C3%A3o.).
 
 </details>
 </details>
 
-Ficou em dúvida? [Chame no WhatsApp](https://wa.me/5551996443906?text=Ol%C3%A1!%20Quero%20ajuda%20para%20escolher%20o%20plano%20do%20Nexia%20Gest%C3%A3o.) e a gente indica o plano certo.
+Ficou em dúvida? [Chame no WhatsApp](https://wa.me/5551926343119?text=Ol%C3%A1!%20Quero%20ajuda%20para%20escolher%20o%20plano%20do%20Nexia%20Gest%C3%A3o.) e a gente indica o plano certo.
 
 ---
 
@@ -315,7 +315,7 @@ Sistemas sob medida para quem faz o social acontecer.
 
 Quer conhecer o sistema ou ver uma demonstração?
 
-[![Fale no WhatsApp](https://img.shields.io/badge/Fale%20no%20WhatsApp-(51)%2099644--3906-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5551996443906?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Nexia%20Gest%C3%A3o.)
+[![Fale no WhatsApp](https://img.shields.io/badge/Fale%20no%20WhatsApp-(51)%2092634--3119-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/5551926343119?text=Ol%C3%A1!%20Quero%20conhecer%20o%20Nexia%20Gest%C3%A3o.)
 [![Visite o site](https://img.shields.io/badge/Visite%20o%20site-nexiatechrs.com.br-1E4A8A?style=for-the-badge)](https://nexiatechrs.com.br)
 
 </div>
