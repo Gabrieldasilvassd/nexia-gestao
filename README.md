@@ -29,6 +29,7 @@ Para OSCs, ONGs, creches, associações e projetos sociais. Direto no navegador 
 - [🎯 Qual plano é o meu?](#-qual-plano-é-o-meu)
 - [Como começar](#como-começar)
 - [Segurança e LGPD](#segurança-e-lgpd)
+- [Atualizações](#atualizações)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Contato](#contato)
 
@@ -237,6 +238,25 @@ Ficou em dúvida? [Chame no WhatsApp](https://wa.me/5551996443906?text=Ol%C3%A1!
 - **LGPD na prática:** consentimento registrado na ficha do atendido, registro de quem acessou cada ficha, exportação dos dados de uma pessoa e anonimização quando ela pedir.
 - **Conexão sempre criptografada** (HTTPS) e cabeçalhos de segurança no site.
 - **Backup incluído** e exportação completa em Excel quando a instituição quiser.
+- **Testes de segurança periódicos:** o sistema passa por avaliação de segurança e as correções entram no ar sem custo para a instituição.
+
+---
+
+## Atualizações
+
+**17 de dezembro de 2026 · Segurança**
+- Avaliação de segurança completa do sistema, com as correções já no ar.
+- Separação entre instituições testada na prática: uma instituição não consegue ver, alterar nem apagar dados de outra.
+- Login da equipe mais protegido: cada e-mail pertence a uma única instituição.
+- Cadastros e chave Pix conferidos também no servidor, não só na tela.
+- Proteção do domínio contra e-mails falsos em nome da Nexia (DMARC).
+
+**14 de dezembro de 2026 · Novidades**
+- Configurações: dados da instituição, Pix e cargos em uma tela só.
+- Cargos com permissão por módulo.
+- Estoque por setor e categoria.
+- Livros cadastrados pelo código de barras.
+- Menu lateral mais organizado e aviso de novidades a cada atualização.
 
 ---
 
